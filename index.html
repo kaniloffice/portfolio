@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anil Kumar • Premium Portfolio</title>
+  <meta name="description" content="Premium portfolio of Anil Kumar — Assistant Professor, Head Training & Placement, Web Developer, Python & AI Trainer, and Data Analyst." />
+  <meta name="theme-color" content="#020617" />
+
+  <meta property="og:title" content="Anil Kumar • Premium Portfolio" />
+  <meta property="og:description" content="Assistant Professor • Head Training & Placement • Web Developer • Python & AI Trainer • Data Analyst" />
+  <meta property="og:type" content="website" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            premium: ['Space Grotesk', 'Inter', 'ui-sans-serif', 'system-ui']
+          },
+          colors: {
+            brand: {
+              50: '#eef6ff', 100: '#daebff', 200: '#b6d7ff', 300: '#8abcff',
+              400: '#5c9aff', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8',
+              800: '#1e40af', 900: '#1e3a8a'
+            },
+            luxe: {
+              cyan: '#22d3ee', violet: '#a78bfa', emerald: '#34d399', pink: '#f472b6', gold: '#facc15'
+            }
+          },
+          boxShadow: {
+            glow: '0 20px 60px -20px rgba(59,130,246,.75)',
+            premium: '0 30px 90px -35px rgba(15,23,42,.7)',
+            innerGlow: 'inset 0 1px 0 rgba(255,255,255,.18), 0 20px 50px -25px rgba(59,130,246,.65)'
+          },
+          keyframes: {
+            aurora: {
+              '0%,100%': { transform: 'translate3d(0,0,0) rotate(0deg) scale(1)' },
+              '33%': { transform: 'translate3d(30px,-35px,0) rotate(10deg) scale(1.08)' },
+              '66%': { transform: 'translate3d(-25px,25px,0) rotate(-8deg) scale(.96)' }
+            },
+            floaty: {
+              '0%,100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-14px)' }
+            },
+            shimmer: {
+              '0%': { backgroundPosition: '-200% center' },
+              '100%': { backgroundPosition: '200% center' }
+            },
+            marquee: {
+              '0%': { transform: 'translateX(0)' },
+              '100%': { transform: 'translateX(-50%)' }
+            },
+            pulseRing: {
+              '0%': { transform: 'scale(.35)', opacity: .75 },
+              '80%,100%': { transform: 'scale(2.3)', opacity: 0 }
+            },
+            reveal: {
+              '0%': { opacity: 0, transform: 'translateY(16px)' },
+              '100%': { opacity: 1, transform: 'translateY(0)' }
+            }
+          },
+          animation: {
+            aurora: 'aurora 16s ease-in-out infinite alternate',
+            floaty: 'floaty 6s ease-in-out infinite',
+            shimmer: 'shimmer 7s linear infinite',
+            marquee: 'marquee 22s linear infinite',
+            pulseRing: 'pulseRing 2.5s cubic-bezier(.215,.61,.355,1) infinite',
+            reveal: 'reveal .75s ease both'
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <script defer src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    html, body { overflow-x: hidden; }
+    body {
+      background:
+        radial-gradient(circle at top left, rgba(59,130,246,.13), transparent 34rem),
+        radial-gradient(circle at 80% 10%, rgba(167,139,250,.12), transparent 32rem),
+        linear-gradient(180deg, #ffffff, #f8fafc 35%, #ffffff);
+    }
+    .dark body {
+      background:
+        radial-gradient(circle at top left, rgba(59,130,246,.18), transparent 34rem),
+        radial-gradient(circle at 80% 10%, rgba(167,139,250,.14), transparent 32rem),
+        linear-gradient(180deg, #020617, #0f172a 45%, #020617);
+    }
+    .noise::before {
+      content: '';
+      position: fixed; inset: 0; pointer-events: none; z-index: 1; opacity: .055;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+    }
+    .glass {
+      background: rgba(255,255,255,.68);
+      border: 1px solid rgba(148,163,184,.28);
+      box-shadow: 0 20px 70px -35px rgba(15,23,42,.5);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+    .dark .glass { background: rgba(15,23,42,.54); border-color: rgba(255,255,255,.10); }
+    .text-gradient {
+      background: linear-gradient(100deg, #60a5fa, #a78bfa, #34d399, #22d3ee);
+      background-size: 220% auto;
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      animation: shimmer 7s linear infinite;
+    }
+    .premium-border { position: relative; }
+    .premium-border::before {
+      content: ''; position: absolute; inset: -1px; border-radius: inherit; padding: 1px;
+      background: linear-gradient(135deg, rgba(96,165,250,.75), rgba(167,139,250,.45), rgba(52,211,153,.65));
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none;
+    }
+    .magnetic { transition: transform .25s ease, box-shadow .25s ease; }
+    .magnetic:hover { transform: translateY(-3px); }
+    .section-title { letter-spacing: -.04em; }
+    .reveal { opacity: 0; transform: translateY(16px); transition: .75s ease; }
+    .reveal.show { opacity: 1; transform: translateY(0); }
+    .project-card:hover img { transform: scale(1.08); }
+    .orb { filter: blur(30px); opacity: .58; }
+    #cursorGlow { position: fixed; width: 22rem; height: 22rem; border-radius: 999px; pointer-events: none; z-index: 0; transform: translate(-50%, -50%); background: radial-gradient(circle, rgba(59,130,246,.18), transparent 65%); transition: opacity .2s ease; }
+    ::selection { background: rgba(59,130,246,.35); }
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-thumb { background: linear-gradient(#3b82f6,#a78bfa); border-radius: 999px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+  </style>
+</head>
+<body class="noise font-display antialiased text-slate-800 dark:text-slate-100">
+  <div id="cursorGlow" class="hidden lg:block"></div>
+  <div id="progress" class="fixed top-0 left-0 h-1 w-0 bg-gradient-to-r from-brand-500 via-luxe-violet to-luxe-emerald z-[70]"></div>
+
+  <header id="navbar" class="fixed top-4 inset-x-0 z-50 px-4 transition-all duration-300">
+    <div class="max-w-7xl mx-auto glass rounded-2xl px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#home" class="font-premium font-bold tracking-tight text-xl flex items-center gap-2">
+        <span class="h-9 w-9 rounded-xl grid place-items-center bg-gradient-to-br from-brand-500 to-luxe-violet text-white shadow-glow">A</span>
+        Anil <span class="text-brand-500">Kumar</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-1 text-sm font-medium">
+        <a class="nav-link px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="#about">About</a>
+        <a class="nav-link px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="#skills">Skills</a>
+        <a class="nav-link px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="#experience">Experience</a>
+        <a class="nav-link px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="#projects">Projects</a>
+        <a class="nav-link px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="#certs">Certifications</a>
+        <a class="nav-link px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="#contact">Contact</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="#resume" class="hidden sm:inline-flex magnetic items-center gap-2 px-4 py-2 rounded-xl text-sm bg-slate-950 text-white dark:bg-white dark:text-slate-950 shadow-premium">
+          <i class="fa-solid fa-file-arrow-down"></i> Resume
+        </a>
+        <button id="themeToggle" class="magnetic h-10 w-10 rounded-xl border border-slate-300/60 dark:border-white/10 grid place-items-center" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+        <button id="menuBtn" class="lg:hidden h-10 w-10 rounded-xl border border-slate-300/60 dark:border-white/10 grid place-items-center" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden max-w-7xl mx-auto mt-2 glass rounded-2xl p-3 lg:hidden">
+      <nav class="grid grid-cols-2 gap-2 text-sm">
+        <a class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="#about">About</a>
+        <a class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="#skills">Skills</a>
+        <a class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="#experience">Experience</a>
+        <a class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="#projects">Projects</a>
+        <a class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="#certs">Certifications</a>
+        <a class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+    <section id="home" class="relative min-h-screen pt-32 pb-20 overflow-hidden">
+      <div class="absolute inset-0 -z-10">
+        <div class="orb animate-aurora absolute top-16 left-8 h-80 w-80 rounded-full bg-brand-500/35"></div>
+        <div class="orb animate-aurora absolute top-20 right-10 h-96 w-96 rounded-full bg-luxe-violet/35" style="animation-delay:-5s"></div>
+        <div class="orb animate-aurora absolute bottom-10 left-1/2 h-80 w-80 rounded-full bg-luxe-emerald/25" style="animation-delay:-9s"></div>
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,rgba(148,163,184,.12)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,.12)_1px,transparent_1px)] bg-[size:70px_70px] [mask-image:radial-gradient(ellipse_at_center,black_20%,transparent_70%)]"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-[1.08fr_.92fr] gap-12 items-center">
+          <div data-aos="fade-right">
+            <div class="inline-flex items-center gap-3 mb-6 glass rounded-full px-4 py-2 text-sm">
+              <span class="relative flex h-3 w-3"><span class="animate-pulseRing absolute inline-flex h-full w-full rounded-full bg-luxe-emerald opacity-75"></span><span class="relative inline-flex rounded-full h-3 w-3 bg-luxe-emerald"></span></span>
+              <span class="font-semibold">Open to collaborate • Available for training, web & analytics projects</span>
+            </div>
+
+            <h1 class="font-premium text-5xl sm:text-6xl lg:text-7xl font-black leading-[.98] tracking-[-.07em]">
+              Building <span class="text-gradient">digital systems</span> that teach, analyze & grow.
+            </h1>
+            <p class="mt-6 text-lg sm:text-xl leading-8 text-slate-600 dark:text-slate-300 max-w-3xl">
+              I’m <strong>Anil Kumar</strong>, Assistant Professor & Head – Training & Placement at MIET Kumaon, Web Developer, Python & AI Trainer, and Data Analyst creating dashboards, automations, academic systems, and student-ready technology solutions.
+            </p>
+            <p class="mt-3 text-brand-600 dark:text-brand-300 font-semibold"><span id="typewriter"></span><span class="animate-pulse">|</span></p>
+
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#projects" class="magnetic premium-border px-6 py-3 rounded-2xl bg-slate-950 text-white dark:bg-white dark:text-slate-950 shadow-glow font-semibold">View Premium Work</a>
+              <a href="#contact" class="magnetic px-6 py-3 rounded-2xl glass font-semibold">Let’s Connect</a>
+              <a href="anil_resume.pdf" target="_blank" class="magnetic px-6 py-3 rounded-2xl border border-slate-300/70 dark:border-white/10 font-semibold">Download CV</a>
+            </div>
+
+            <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-4">
+              <div class="glass rounded-2xl p-4"><p class="counter text-3xl font-black font-premium" data-target="6">0</p><p class="text-sm text-slate-500 dark:text-slate-400">Years Exp.</p></div>
+              <div class="glass rounded-2xl p-4"><p class="counter text-3xl font-black font-premium" data-target="50">0</p><p class="text-sm text-slate-500 dark:text-slate-400">Projects</p></div>
+              <div class="glass rounded-2xl p-4"><p class="counter text-3xl font-black font-premium" data-target="1000">0</p><p class="text-sm text-slate-500 dark:text-slate-400">Students</p></div>
+              <div class="glass rounded-2xl p-4"><p class="counter text-3xl font-black font-premium" data-target="15">0</p><p class="text-sm text-slate-500 dark:text-slate-400">Tech Skills</p></div>
+            </div>
+          </div>
+
+          <div class="relative" data-aos="fade-left">
+            <div class="absolute -inset-8 rounded-[3rem] bg-gradient-to-br from-brand-500/25 via-luxe-violet/20 to-luxe-emerald/25 blur-3xl"></div>
+            <div id="profileCard" class="relative premium-border glass rounded-[2rem] p-4 sm:p-5 shadow-premium overflow-hidden">
+              <div class="absolute top-4 left-4 right-4 flex justify-between text-xs text-white/90 z-10">
+                <span class="glass rounded-full px-3 py-1 dark:bg-white/10">Ghaziabad, India</span>
+                <span class="glass rounded-full px-3 py-1 dark:bg-white/10">AI • Web • Data</span>
+              </div>
+              <img src="pic.jpg" alt="Anil Kumar" class="w-full aspect-[4/5] object-cover rounded-[1.5rem] shadow-xl" loading="eager" />
+              <div class="absolute bottom-8 left-8 right-8 glass rounded-2xl p-4">
+                <p class="font-premium font-bold text-lg">Anil Kumar</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300">Assistant Professor • Web Developer • Data Analyst</p>
+              </div>
+            </div>
+            <div class="absolute -right-3 sm:-right-8 top-20 animate-floaty glass rounded-2xl p-4 shadow-glow">
+              <i class="fa-solid fa-chart-line text-brand-500 text-2xl"></i>
+              <p class="text-sm font-bold mt-1">Power BI</p>
+            </div>
+            <div class="absolute -left-3 sm:-left-8 bottom-24 animate-floaty glass rounded-2xl p-4 shadow-glow" style="animation-delay:-2s">
+              <i class="fa-brands fa-python text-luxe-emerald text-2xl"></i>
+              <p class="text-sm font-bold mt-1">Python AI</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-6 border-y border-slate-200/60 dark:border-white/10 overflow-hidden bg-white/50 dark:bg-slate-950/40">
+      <div class="flex gap-8 whitespace-nowrap animate-marquee text-sm font-semibold text-slate-500 dark:text-slate-400">
+        <div class="flex gap-8 min-w-max">
+          <span>Python</span><span>Power BI</span><span>SQL</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>.NET</span><span>AI Training</span><span>Pandas</span><span>NumPy</span><span>Automation</span>
+        </div>
+        <div class="flex gap-8 min-w-max" aria-hidden="true">
+          <span>Python</span><span>Power BI</span><span>SQL</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>.NET</span><span>AI Training</span><span>Pandas</span><span>NumPy</span><span>Automation</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-[.9fr_1.1fr] gap-8 items-start">
+          <div data-aos="fade-up">
+            <p class="text-brand-600 dark:text-brand-300 font-bold uppercase tracking-[.25em] text-xs">About Me</p>
+            <h2 class="section-title font-premium text-4xl sm:text-5xl font-black mt-3">A technology mentor with industry-grade execution.</h2>
+          </div>
+          <div class="glass rounded-[2rem] p-6 sm:p-8" data-aos="fade-left">
+            <p class="text-slate-600 dark:text-slate-300 leading-8">
+              A highly skilled professional with 6+ years of experience across data analytics, web development, automation, and teaching. Currently serving as Assistant Professor and Head of Training & Placement at MIET Kumaon, while managing college website operations, databases, training programs, and industry-readiness initiatives.
+            </p>
+            <div class="mt-6 grid sm:grid-cols-2 gap-4">
+              <div class="premium-border rounded-2xl p-5 bg-white/60 dark:bg-white/5"><i class="fa-solid fa-graduation-cap text-brand-500"></i><h3 class="font-bold mt-3">Academic Leadership</h3><p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Student training, mentoring, workshops and placement coordination.</p></div>
+              <div class="premium-border rounded-2xl p-5 bg-white/60 dark:bg-white/5"><i class="fa-solid fa-code text-luxe-violet"></i><h3 class="font-bold mt-3">Web Development</h3><p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Responsive websites, databases, portals and automation workflows.</p></div>
+              <div class="premium-border rounded-2xl p-5 bg-white/60 dark:bg-white/5"><i class="fa-solid fa-chart-pie text-luxe-emerald"></i><h3 class="font-bold mt-3">Data Analytics</h3><p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Dashboards, reporting, data transformation and decision support.</p></div>
+              <div class="premium-border rounded-2xl p-5 bg-white/60 dark:bg-white/5"><i class="fa-solid fa-brain text-luxe-pink"></i><h3 class="font-bold mt-3">Python & AI</h3><p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Training students in programming, AI concepts and automation.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="py-24 bg-slate-50/80 dark:bg-slate-900/35">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between gap-6 flex-wrap">
+          <div>
+            <p class="text-brand-600 dark:text-brand-300 font-bold uppercase tracking-[.25em] text-xs">Skill Matrix</p>
+            <h2 class="section-title font-premium text-4xl sm:text-5xl font-black mt-3">Tools I use to build impact.</h2>
+          </div>
+          <p class="max-w-xl text-slate-600 dark:text-slate-300">A premium snapshot of technical, analytical and leadership capabilities.</p>
+        </div>
+        <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="skill-tile glass rounded-[1.75rem] p-6" data-aos="zoom-in"><div class="text-4xl mb-4"><i class="fa-solid fa-chart-simple text-brand-500"></i></div><h3 class="font-bold text-xl">Analytics</h3><p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Power BI, dashboards, data visualization, reporting and storytelling.</p><div class="mt-5 h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"><span class="skill block h-full rounded-full bg-brand-500 w-0" data-percent="92"></span></div></div>
+          <div class="skill-tile glass rounded-[1.75rem] p-6" data-aos="zoom-in" data-aos-delay="80"><div class="text-4xl mb-4"><i class="fa-brands fa-python text-luxe-emerald"></i></div><h3 class="font-bold text-xl">Python</h3><p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Pandas, NumPy, Matplotlib, automation, AI modules and training.</p><div class="mt-5 h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"><span class="skill block h-full rounded-full bg-luxe-emerald w-0" data-percent="88"></span></div></div>
+          <div class="skill-tile glass rounded-[1.75rem] p-6" data-aos="zoom-in" data-aos-delay="160"><div class="text-4xl mb-4"><i class="fa-solid fa-database text-luxe-violet"></i></div><h3 class="font-bold text-xl">Database</h3><p class="mt-2 text-sm text-slate-500 dark:text-slate-400">SQL, MySQL, data modeling, queries and backend operations.</p><div class="mt-5 h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"><span class="skill block h-full rounded-full bg-luxe-violet w-0" data-percent="84"></span></div></div>
+          <div class="skill-tile glass rounded-[1.75rem] p-6" data-aos="zoom-in" data-aos-delay="240"><div class="text-4xl mb-4"><i class="fa-solid fa-laptop-code text-luxe-pink"></i></div><h3 class="font-bold text-xl">Web Dev</h3><p class="mt-2 text-sm text-slate-500 dark:text-slate-400">HTML, CSS, JS, PHP, .NET, responsive UI and admin panels.</p><div class="mt-5 h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"><span class="skill block h-full rounded-full bg-luxe-pink w-0" data-percent="86"></span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p class="text-brand-600 dark:text-brand-300 font-bold uppercase tracking-[.25em] text-xs">Career Journey</p>
+        <h2 class="section-title font-premium text-4xl sm:text-5xl font-black mt-3">Experience timeline.</h2>
+        <div class="mt-12 relative">
+          <span class="absolute left-5 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-brand-500 via-luxe-violet to-luxe-emerald"></span>
+          <div class="grid gap-8">
+            <article class="timeline-item md:w-[calc(50%-2rem)] md:ml-auto glass rounded-[1.75rem] p-6" data-aos="fade-left"><span class="text-sm text-brand-600 dark:text-brand-300 font-bold">Aug 2024 – Present • MIET Kumaon</span><h3 class="mt-2 text-xl font-bold">Assistant Professor & Head – Training & Placement</h3><p class="mt-3 text-sm text-slate-600 dark:text-slate-300">Teaching Computer Science, mentoring students, managing recruitment technical needs, college systems, websites, databases, workshops and seminars.</p></article>
+            <article class="timeline-item md:w-[calc(50%-2rem)] glass rounded-[1.75rem] p-6" data-aos="fade-right"><span class="text-sm text-brand-600 dark:text-brand-300 font-bold">Oct 2023 – Aug 2024 • Infiniti Tech Solution</span><h3 class="mt-2 text-xl font-bold">Python & Power BI Developer</h3><p class="mt-3 text-sm text-slate-600 dark:text-slate-300">Built interactive dashboards, automated data processing, performed data cleansing, transformation and analytics modeling.</p></article>
+            <article class="timeline-item md:w-[calc(50%-2rem)] md:ml-auto glass rounded-[1.75rem] p-6" data-aos="fade-left"><span class="text-sm text-brand-600 dark:text-brand-300 font-bold">May 2022 – Sep 2023 • Softcrayons Pvt. Ltd.</span><h3 class="mt-2 text-xl font-bold">Data Analyst</h3><p class="mt-3 text-sm text-slate-600 dark:text-slate-300">Power BI apps, issue resolution, end-user support, debugging and collaboration with project managers, testers and users.</p></article>
+            <article class="timeline-item md:w-[calc(50%-2rem)] glass rounded-[1.75rem] p-6" data-aos="fade-right"><span class="text-sm text-brand-600 dark:text-brand-300 font-bold">2014 – 2017</span><h3 class="mt-2 text-xl font-bold">Web Development & Database Engineering</h3><p class="mt-3 text-sm text-slate-600 dark:text-slate-300">Delivered web application support, database management, .NET deployments, compatibility testing and documentation.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="py-24 bg-slate-50/80 dark:bg-slate-900/35">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between gap-6 flex-wrap">
+          <div>
+            <p class="text-brand-600 dark:text-brand-300 font-bold uppercase tracking-[.25em] text-xs">Selected Work</p>
+            <h2 class="section-title font-premium text-4xl sm:text-5xl font-black mt-3">Premium project showcase.</h2>
+          </div>
+          <div class="flex flex-wrap gap-2 text-sm">
+            <button class="filter active px-4 py-2 rounded-xl glass" data-filter="all">All</button>
+            <button class="filter px-4 py-2 rounded-xl glass" data-filter="analytics">Analytics</button>
+            <button class="filter px-4 py-2 rounded-xl glass" data-filter="web">Web</button>
+          </div>
+        </div>
+        <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <a data-category="analytics" href="https://app.powerbi.com/view?r=eyJrIjoiZTM1NDhmN2UtMDQzMy00NDAxLWEzZmQtMGU5Mjc0YTAxOGMwIiwidCI6IjYyNWVhMTE3LTkzY2YtNDQ3MC1iMDZhLThjMzJkNGQzNmNjYSJ9" target="_blank" class="project-card group glass rounded-[1.75rem] p-4 overflow-hidden magnetic"><div class="aspect-video rounded-[1.25rem] overflow-hidden"><img src="sales.jpg" alt="Sales Dashboard" class="w-full h-full object-cover transition duration-700" loading="lazy"></div><div class="p-2 pt-5"><span class="text-xs font-bold text-brand-600 dark:text-brand-300">Power BI • Analytics</span><h3 class="mt-2 text-xl font-bold">Sales Management Dashboard</h3><p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Yearly performance, top clients, profitable products and region intelligence.</p></div></a>
+          <a data-category="analytics" href="https://app.powerbi.com/view?r=eyJrIjoiMTNiYTAxMzAtODE1OS00ODY5LTkxNmYtOTNlNjRmMzdhM2ZkIiwidCI6IjYyNWVhMTE3LTkzY2YtNDQ3MC1iMDZhLThjMzJkNGQzNmNjYSJ9&pageName=ReportSection" target="_blank" class="project-card group glass rounded-[1.75rem] p-4 overflow-hidden magnetic"><div class="aspect-video rounded-[1.25rem] overflow-hidden"><img src="crypto.jpg" alt="CryptoCurrency Insights" class="w-full h-full object-cover transition duration-700" loading="lazy"></div><div class="p-2 pt-5"><span class="text-xs font-bold text-brand-600 dark:text-brand-300">Power BI • Forecasting</span><h3 class="mt-2 text-xl font-bold">CryptoCurrency Insights</h3><p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Live values and trend prediction based on historical data patterns.</p></div></a>
+          <a data-category="analytics" href="https://colab.research.google.com/drive/1EWWcaQIGke-vl8GhcwJC779rfw5cLoB-?usp=sharing" target="_blank" class="project-card group glass rounded-[1.75rem] p-4 overflow-hidden magnetic"><div class="aspect-video rounded-[1.25rem] overflow-hidden"><img src="covid.jpg" alt="COVID-19 Analytics India" class="w-full h-full object-cover transition duration-700" loading="lazy"></div><div class="p-2 pt-5"><span class="text-xs font-bold text-brand-600 dark:text-brand-300">Python • Colab</span><h3 class="mt-2 text-xl font-bold">COVID-19 Analytics India</h3><p class="mt-2 text-sm text-slate-500 dark:text-slate-400">State-wise cases, vaccination and comparative analytics reporting.</p></div></a>
+          <a data-category="web" href="https://anilprojects.cfd/edutechboom/index.html" target="_blank" class="project-card group glass rounded-[1.75rem] p-4 overflow-hidden magnetic"><div class="aspect-video rounded-[1.25rem] overflow-hidden"><img src="edutechboom.jpg" alt="EduTechBoom Project" class="w-full h-full object-cover transition duration-700" loading="lazy"></div><div class="p-2 pt-5"><span class="text-xs font-bold text-brand-600 dark:text-brand-300">PHP • MySQL</span><h3 class="mt-2 text-xl font-bold">EduTechBoom</h3><p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Multi-page online IT training platform with dynamic content.</p></div></a>
+          <a data-category="web" href="http://hemayasss.ae/" target="_blank" class="project-card group glass rounded-[1.75rem] p-4 overflow-hidden magnetic"><div class="aspect-video rounded-[1.25rem] overflow-hidden"><img src="hemayas.jpg" alt="Hemaya Security Solution" class="w-full h-full object-cover transition duration-700" loading="lazy"></div><div class="p-2 pt-5"><span class="text-xs font-bold text-brand-600 dark:text-brand-300">ASP.NET • SQL Server</span><h3 class="mt-2 text-xl font-bold">Hemaya Security Solution</h3><p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Security solutions platform with structured web architecture.</p></div></a>
+          <a data-category="web" href="http://www.ecdm.us" target="_blank" class="project-card group glass rounded-[1.75rem] p-4 overflow-hidden magnetic"><div class="aspect-video rounded-[1.25rem] overflow-hidden"><img src="digital.jpg" alt="e-College of Digital Marketing" class="w-full h-full object-cover transition duration-700" loading="lazy"></div><div class="p-2 pt-5"><span class="text-xs font-bold text-brand-600 dark:text-brand-300">ASP.NET • Education</span><h3 class="mt-2 text-xl font-bold">e-College of Digital Marketing</h3><p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Digital marketing education website powered by SQL Server.</p></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="certs" class="py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p class="text-brand-600 dark:text-brand-300 font-bold uppercase tracking-[.25em] text-xs">Credentials</p>
+        <h2 class="section-title font-premium text-4xl sm:text-5xl font-black mt-3">Certifications & education.</h2>
+        <div class="mt-10 grid md:grid-cols-2 gap-6">
+          <div class="glass rounded-[1.75rem] p-7" data-aos="fade-right"><i class="fa-brands fa-microsoft text-3xl text-brand-500"></i><h3 class="font-bold text-xl mt-4">Microsoft • Power BI Data Analyst Associate</h3><p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Expertise in data modeling, transformation and visualization with Power BI.</p><a class="mt-5 inline-flex items-center gap-2 text-brand-600 dark:text-brand-300 font-bold" target="_blank" href="https://learn.microsoft.com/en-us/users/anilkumar-2493/credentials/6d11e03d1fa35bfa">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          <div class="glass rounded-[1.75rem] p-7" data-aos="fade-left"><i class="fa-brands fa-google text-3xl text-luxe-emerald"></i><h3 class="font-bold text-xl mt-4">Google • Data Analytics Professional Certificate</h3><p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Hands-on training in data cleaning, visualization, project management and storytelling.</p><a class="mt-5 inline-flex items-center gap-2 text-brand-600 dark:text-brand-300 font-bold" target="_blank" href="https://drive.google.com/file/d/160mTxgFBFiK41KWDNdkFIxtRm2eJosuB/view">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          <div class="glass rounded-[1.75rem] p-7" data-aos="fade-right"><i class="fa-solid fa-user-graduate text-3xl text-luxe-violet"></i><h3 class="font-bold text-xl mt-4">MCA</h3><p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Galgotias College of Engineering & Technology · UPTU · 2014 · 68.76%</p></div>
+          <div class="glass rounded-[1.75rem] p-7" data-aos="fade-left"><i class="fa-solid fa-book-open-reader text-3xl text-luxe-pink"></i><h3 class="font-bold text-xl mt-4">BCA</h3><p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Institute of Management & Research · CCS University · 2010 · 71.30%</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="relative overflow-hidden rounded-[2rem] p-8 sm:p-10 bg-slate-950 text-white shadow-premium">
+          <div class="absolute -right-16 -top-16 h-64 w-64 rounded-full bg-brand-500/30 blur-3xl"></div>
+          <div class="absolute -left-16 -bottom-16 h-64 w-64 rounded-full bg-luxe-violet/30 blur-3xl"></div>
+          <div class="relative flex flex-wrap items-center justify-between gap-6">
+            <div><p class="text-brand-200 font-bold uppercase tracking-[.25em] text-xs">Resume</p><h3 class="font-premium text-3xl font-black mt-2">Want the concise PDF profile?</h3><p class="mt-2 text-slate-300">Download my professional resume with experience, skills and selected projects.</p></div>
+            <a href="anil_resume.pdf" target="_blank" class="magnetic px-6 py-3 rounded-2xl bg-white text-slate-950 font-bold shadow-glow"><i class="fa-solid fa-file-arrow-down mr-2"></i>Download PDF</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-[.9fr_1.1fr] gap-8">
+          <div data-aos="fade-right">
+            <p class="text-brand-600 dark:text-brand-300 font-bold uppercase tracking-[.25em] text-xs">Contact</p>
+            <h2 class="section-title font-premium text-4xl sm:text-5xl font-black mt-3">Let’s build something meaningful.</h2>
+            <p class="mt-5 text-slate-600 dark:text-slate-300 leading-8">Connect for training, placement support, web development, dashboards, automation or academic technology projects.</p>
+            <div class="mt-8 grid gap-4">
+              <a class="glass rounded-2xl p-4 flex items-center gap-4 magnetic" href="mailto:kaniloffice@gmail.com"><span class="h-12 w-12 rounded-xl bg-brand-500 text-white grid place-items-center"><i class="fa-solid fa-envelope"></i></span><span><strong>Email</strong><br><span class="text-sm text-slate-500 dark:text-slate-400">kaniloffice@gmail.com</span></span></a>
+              <a class="glass rounded-2xl p-4 flex items-center gap-4 magnetic" href="https://www.linkedin.com/in/anil-kumar-14607142/" target="_blank"><span class="h-12 w-12 rounded-xl bg-[#0A66C2] text-white grid place-items-center"><i class="fa-brands fa-linkedin-in"></i></span><span><strong>LinkedIn</strong><br><span class="text-sm text-slate-500 dark:text-slate-400">Professional profile</span></span></a>
+              <div class="glass rounded-2xl p-4 flex items-center gap-4"><span class="h-12 w-12 rounded-xl bg-luxe-emerald text-white grid place-items-center"><i class="fa-solid fa-location-dot"></i></span><span><strong>Location</strong><br><span class="text-sm text-slate-500 dark:text-slate-400">Ghaziabad, India</span></span></div>
+            </div>
+          </div>
+          <div class="glass rounded-[2rem] p-8 flex flex-col justify-center items-center text-center" data-aos="fade-left">
+
+    <div class="h-20 w-20 rounded-full bg-gradient-to-r from-brand-500 to-luxe-violet text-white flex items-center justify-center text-3xl mb-6 shadow-glow">
+        <i class="fa-solid fa-file-signature"></i>
+    </div>
+
+    <h3 class="text-3xl font-bold mb-4">
+        Let's Work Together
+    </h3>
+
+    <p class="text-slate-600 dark:text-slate-300 max-w-md leading-7 mb-8">
+        Have a project, training requirement, collaboration opportunity, or want to hire me?
+        Fill out a short form and I'll get back to you as soon as possible.
+    </p>
+
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfk0RpLgJpwOfTICI89kIsmySoOjZnWU7NIw8TS-TBLZgaTYw/viewform?usp=header"
+       target="_blank"
+       class="magnetic px-8 py-4 rounded-2xl bg-slate-950 text-white dark:bg-white dark:text-slate-950 font-bold shadow-glow hover:scale-105 transition">
+
+        <i class="fa-solid fa-paper-plane mr-2"></i>
+        Open Contact Form
+    </a>
+
+    <p class="text-sm text-slate-500 dark:text-slate-400 mt-5">
+        Takes less than 1 minute to complete.
+    </p>
+
+</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-10 py-10 border-t border-slate-200/60 dark:border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
+      <p>© <span id="year"></span> Anil Kumar. Crafted with premium UI, performance and accessibility in mind.</p>
+      <a href="#home" class="font-bold text-brand-600 dark:text-brand-300">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden md:flex glass rounded-2xl p-2 gap-1">
+    <a class="h-11 w-11 grid place-items-center rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="#home" aria-label="Home"><i class="fa-solid fa-house"></i></a>
+    <a class="h-11 w-11 grid place-items-center rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="#projects" aria-label="Projects"><i class="fa-solid fa-layer-group"></i></a>
+    <a class="h-11 w-11 grid place-items-center rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="mailto:kaniloffice@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    <a class="h-11 w-11 grid place-items-center rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="https://www.linkedin.com/in/anil-kumar-14607142/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+    <a class="h-11 w-11 grid place-items-center rounded-xl hover:bg-slate-100 dark:hover:bg-white/10" href="anil_resume.pdf" target="_blank" aria-label="Resume"><i class="fa-solid fa-file-arrow-down"></i></a>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.AOS && typeof AOS.init === 'function') AOS.init({ once: true, duration: 800, easing: 'ease-out-cubic', offset: 80 });
+
+      const root = document.documentElement;
+      const themeToggle = document.getElementById('themeToggle');
+      try {
+        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) root.classList.add('dark');
+      } catch(e) {}
+      themeToggle?.addEventListener('click', () => {
+        root.classList.toggle('dark');
+        try { localStorage.setItem('theme', root.classList.contains('dark') ? 'dark' : 'light'); } catch(e) {}
+        themeToggle.innerHTML = root.classList.contains('dark') ? '<i class="fa-solid fa-sun"></i>' : '<i class="fa-solid fa-moon"></i>';
+      });
+      themeToggle.innerHTML = root.classList.contains('dark') ? '<i class="fa-solid fa-sun"></i>' : '<i class="fa-solid fa-moon"></i>';
+
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      menuBtn?.addEventListener('click', () => mobileMenu?.classList.toggle('hidden'));
+      mobileMenu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+      const roles = ['Assistant Professor & Head – T&P', 'Web Developer managing MIET Kumaon website & DB', 'Python & AI Module Trainer', 'Data Analyst • Power BI • Pandas • Python'];
+      const tw = document.getElementById('typewriter');
+      let roleIndex = 0, charIndex = 0, deleting = false;
+      function type() {
+        if (!tw) return;
+        const current = roles[roleIndex];
+        if (!deleting) {
+          tw.textContent = current.slice(0, ++charIndex);
+          if (charIndex === current.length) { deleting = true; setTimeout(type, 1300); return; }
+        } else {
+          tw.textContent = current.slice(0, --charIndex);
+          if (charIndex === 0) { deleting = false; roleIndex = (roleIndex + 1) % roles.length; }
+        }
+        setTimeout(type, deleting ? 28 : 58);
+      }
+      type();
+
+      const progress = document.getElementById('progress');
+      const navbar = document.getElementById('navbar');
+      window.addEventListener('scroll', () => {
+        const scrollable = document.documentElement.scrollHeight - innerHeight;
+        progress.style.width = `${Math.max(0, Math.min(100, scrollY / scrollable * 100))}%`;
+        navbar.classList.toggle('top-2', scrollY > 40);
+        navbar.classList.toggle('top-4', scrollY <= 40);
+      }, { passive: true });
+
+      const glow = document.getElementById('cursorGlow');
+      window.addEventListener('pointermove', e => {
+        if (!glow) return;
+        glow.style.left = e.clientX + 'px';
+        glow.style.top = e.clientY + 'px';
+      }, { passive: true });
+
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (!e.isIntersecting) return;
+          e.target.querySelectorAll?.('.skill').forEach(el => {
+            el.style.width = el.dataset.percent + '%';
+            el.style.transition = 'width 1300ms cubic-bezier(.22,1,.36,1)';
+          });
+          if (e.target.classList.contains('skill')) {
+            e.target.style.width = e.target.dataset.percent + '%';
+            e.target.style.transition = 'width 1300ms cubic-bezier(.22,1,.36,1)';
+          }
+          observer.unobserve(e.target);
+        });
+      }, { threshold: .35 });
+      document.querySelectorAll('.skill-tile, .skill').forEach(el => observer.observe(el));
+
+      const counterObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          const target = Number(el.dataset.target || 0);
+          const suffix = target >= 6 ? '+' : '';
+          const start = performance.now();
+          const duration = 1100;
+          function tick(now) {
+            const p = Math.min(1, (now - start) / duration);
+            const eased = 1 - Math.pow(1 - p, 3);
+            el.textContent = Math.round(target * eased).toLocaleString() + suffix;
+            if (p < 1) requestAnimationFrame(tick);
+          }
+          requestAnimationFrame(tick);
+          counterObserver.unobserve(el);
+        });
+      }, { threshold: .6 });
+      document.querySelectorAll('.counter').forEach(el => counterObserver.observe(el));
+
+      const filters = document.querySelectorAll('.filter');
+      const cards = document.querySelectorAll('[data-category]');
+      filters.forEach(btn => btn.addEventListener('click', () => {
+        filters.forEach(b => b.classList.remove('active', 'bg-slate-950', 'text-white', 'dark:bg-white', 'dark:text-slate-950'));
+        btn.classList.add('active', 'bg-slate-950', 'text-white', 'dark:bg-white', 'dark:text-slate-950');
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          const show = filter === 'all' || card.dataset.category === filter;
+          card.style.display = show ? '' : 'none';
+          if (show) card.animate([{opacity:0, transform:'translateY(12px)'},{opacity:1, transform:'translateY(0)'}], {duration:300, easing:'ease-out'});
+        });
+      }));
+      document.querySelector('.filter.active')?.classList.add('bg-slate-950', 'text-white', 'dark:bg-white', 'dark:text-slate-950');
+
+      const profileCard = document.getElementById('profileCard');
+      profileCard?.addEventListener('pointermove', (e) => {
+        const r = profileCard.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - .5;
+        const y = (e.clientY - r.top) / r.height - .5;
+        profileCard.style.transform = `perspective(900px) rotateY(${x * 7}deg) rotateX(${-y * 7}deg) translateY(-2px)`;
+      });
+      profileCard?.addEventListener('pointerleave', () => profileCard.style.transform = 'perspective(900px) rotateY(0) rotateX(0)');
+
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
